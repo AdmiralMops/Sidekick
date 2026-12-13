@@ -11,6 +11,7 @@ public class UiLanguageProvider(ISettingsService settingsService) : IUiLanguageP
         "en",
         "fr",
         "ko",
+        "ru",
     ];
 
     private string? currentLanguage;
@@ -22,7 +23,7 @@ public class UiLanguageProvider(ISettingsService settingsService) : IUiLanguageP
     public async Task Initialize()
     {
         var language = await settingsService.GetStringAsync(SettingKeys.LanguageUi);
-        Set(language ?? "en");
+        Set(language ?? "ru");
     }
 
     /// <inheritdoc />
@@ -38,7 +39,7 @@ public class UiLanguageProvider(ISettingsService settingsService) : IUiLanguageP
     public async Task<CultureInfo> Get()
     {
         var language = await settingsService.GetStringAsync(SettingKeys.LanguageUi);
-        var cultureInfo = CultureInfo.GetCultureInfo(language ?? "en");
+        var cultureInfo = CultureInfo.GetCultureInfo(language ?? "ru");
 
         return cultureInfo;
     }
@@ -46,7 +47,7 @@ public class UiLanguageProvider(ISettingsService settingsService) : IUiLanguageP
     /// <inheritdoc />
     public void Set(string? name)
     {
-        name ??= "en";
+        name ??= "ru";
         if (currentLanguage == name)
         {
             return;

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="Check_For_Updates" xml:space="preserve">      <value>Проверить обновления</value>
+  </data>
+  <data name="Discord_Server" xml:space="preserve">      <value>Сервер Discord</value>
+  </data>
+  <data name="GitHub_Repository" xml:space="preserve">      <value>Репозиторий GitHub</value>
+  </data>
+  <data name="Official_Website" xml:space="preserve">      <value>Официальный сайт</value>
+  </data>
+  <data name="Websites" xml:space="preserve">      <value>Сайты</value>
+  </data>
+  <data name="Community" xml:space="preserve">      <value>Сообщество</value>
+  </data>
+    <data name="Reset_Cache" xml:space="preserve">      <value>Сбросить кэш</value>
+    </data>
+    <data name="Data" xml:space="preserve">      <value>Данные</value>
+    </data>
+    <data name="Open_Data_Folder" xml:space="preserve">      <value>Открыть папку данных</value>
+    </data>
+</root>

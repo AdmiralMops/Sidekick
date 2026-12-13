@@ -4,6 +4,21 @@
 
 A Path of Exile and Path of Exile 2 companion tool. Price check items, check for dangerous map modifiers, and more!
 
+> **Русский форк.** Это неофициальный перевод Sidekick на русский язык: интерфейс полностью
+> на русском, шрифт с кириллицей (PT Serif) заменяет Fontin, язык по умолчанию — русский.
+> Игровые данные (предметы, характеристики, фильтры) приходят с `ru.pathofexile.com`, когда в
+> настройках выбран русский язык игры, поэтому переводить их не нужно. Оригинал:
+> [Sidekick-Poe/Sidekick](https://github.com/Sidekick-Poe/Sidekick), лицензия MIT.
+>
+> Скачать: [releases](https://github.com/AdmiralMops/Sidekick/releases/latest) — `Sidekick-win-Setup.exe` (ставится и
+> обновляется сам) или переносимый архив. Windows может показать предупреждение SmartScreen:
+> сборка без платной подписи, «Подробнее → Выполнить всё равно».
+>
+> Собрать самому: `dotnet build -c Release` (нужен .NET SDK 10), затем
+> `dotnet run --project src/Sidekick.Avalonia`. Обновить перевод с апстрима:
+> `git remote add upstream https://github.com/Sidekick-Poe/Sidekick.git && git fetch upstream && git merge upstream/main`
+> — конфликты возможны только в `*.ru.resx` и `Directory.Build.props`.
+
 [![Website](https://img.shields.io/badge/Website-6b6ebe?style=for-the-badge)](https://sidekick-poe.github.io/) [![Website](https://img.shields.io/badge/Download-00BCD4?style=for-the-badge)](https://github.com/Sidekick-Poe/Sidekick/releases/latest)
 
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/sidekickpoe)

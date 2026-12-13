@@ -21,7 +21,7 @@ public static class DataConstants
         Chart = new Chart
         {
             Background = "transparent",
-            FontFamily = "fontin",
+            FontFamily = "pt serif",
             Toolbar = new Toolbar
             {
                 Show = false

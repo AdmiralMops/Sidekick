@@ -3,8 +3,9 @@
              x:Class="Sidekick.Avalonia.App"
              RequestedThemeVariant="Dark">
     <Application.Resources>
-        <FontFamily x:Key="FontinFont">Assets/Fonts/fontin-regular-webfont.ttf#Fontin</FontFamily>
-        <FontFamily x:Key="FontinSmallCapsFont">Assets/Fonts/fontin-smallcaps-webfont.ttf#Fontin SmallCaps</FontFamily>
+        <FontFamily x:Key="FontinFont">Assets/Fonts/pt-serif-regular.ttf#PT Serif</FontFamily>
+        <!-- PT Serif has no small-caps face; the bold one keeps the headings' weight. -->
+        <FontFamily x:Key="FontinSmallCapsFont">Assets/Fonts/pt-serif-bold.ttf#PT Serif</FontFamily>
 
         <SolidColorBrush x:Key="PanelBackgroundBrush" Color="#181816" />
         <SolidColorBrush x:Key="PanelBorderBrush" Color="#252525" />

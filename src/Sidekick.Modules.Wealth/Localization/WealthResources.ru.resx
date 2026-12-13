@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="Item_Total_Minimum" xml:space="preserve">      <value>Мин. общая стоимость предмета</value>
+    </data>
+    <data name="Total_Value" xml:space="preserve">      <value>Общая стоимость</value>
+    </data>
+    <data name="Stash_Value" xml:space="preserve">      <value>Стоимость тайника</value>
+    </data>
+    <data name="Clear_All_Data" xml:space="preserve">      <value>Очистить все данные</value>
+    </data>
+    <data name="Clear_All_Data_Confirmation" xml:space="preserve">      <value>Все данные трекера богатства будут удалены. Продолжить?</value>
+    </data>
+    <data name="Stash_Tabs" xml:space="preserve">      <value>Вкладки тайника</value>
+    </data>
+    <data name="Item_Settings" xml:space="preserve">      <value>Настройки предметов</value>
+    </data>
+    <data name="Running" xml:space="preserve">      <value>Выполняется</value>
+    </data>
+    <data name="Failed" xml:space="preserve">      <value>Не удалось</value>
+    </data>
+    <data name="Price_Selected_Tabs" xml:space="preserve">      <value>Обновить стоимость</value>
+    </data>
+    <data name="Wealth_Tracker" xml:space="preserve">      <value>Трекер богатства</value>
+    </data>
+    <data name="Not_Supported_Game" xml:space="preserve">      <value>Трекер богатства пока поддерживается только в Path of Exile 1.</value>
+    </data>
+    <data name="Not_Supported" xml:space="preserve">      <value>Трекер богатства не поддерживается в этой версии Sidekick.</value>
+    </data>
+    <data name="No_Tabs_Selected" xml:space="preserve">      <value>Вкладки не выбраны</value>
+    </data>
+    <data name="Fetch_Tabs" xml:space="preserve">      <value>Загрузить вкладки</value>
+    </data>
+    <data name="Stash_Help" xml:space="preserve">      <value>Авторизуйтесь выше, затем нажмите «Загрузить вкладки».</value>
+    </data>
+    <data name="Authenticate_Help" xml:space="preserve">      <value>Для работы трекера богатства начните с авторизации.</value>
+    </data>
+    <data name="Fetch_Tabs_Help" xml:space="preserve">      <value>Загружает список вкладок из аккаунта на серверах GGG.</value>
+    </data>
+    <data name="Price_Selected_Tabs_Help" xml:space="preserve">      <value>Обновляет стоимость всех выбранных вкладок. Большое число вкладок может снизить производительность. Уникальные предметы и кластерные самоцветы не поддерживаются.</value>
+    </data>
+    <data name="Clear_All_Data_Help" xml:space="preserve">      <value>Удаляет все данные текущей лиги, чтобы начать заново.</value>
+    </data>
+    <data name="Refresh" xml:space="preserve">      <value>Обновить</value>
+    </data>
+</root>

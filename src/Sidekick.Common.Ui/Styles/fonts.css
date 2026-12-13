@@ -27,4 +27,27 @@
         font-weight: normal;
         font-style: normal;
     }
+
+    /* PT Serif (ParaType, OFL) carries Cyrillic, which Fontin does not have at all: without it
+       every Russian glyph would fall back to the system font and a line would mix two typefaces. */
+    @font-face {
+        font-family: 'pt serif';
+        src: url("/_content/Sidekick.Common.Ui/fonts/pt-serif-regular.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+    }
+
+    @font-face {
+        font-family: 'pt serif';
+        src: url("/_content/Sidekick.Common.Ui/fonts/pt-serif-bold.ttf") format("truetype");
+        font-weight: bold;
+        font-style: normal;
+    }
+
+    @font-face {
+        font-family: 'pt serif';
+        src: url("/_content/Sidekick.Common.Ui/fonts/pt-serif-italic.ttf") format("truetype");
+        font-weight: normal;
+        font-style: italic;
+    }
 }

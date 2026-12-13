@@ -10,7 +10,7 @@ public static class ServiceCollectionExtensions
         services.TryAddSingleton<ISettingsService, SettingsService>();
 
         services.SetSidekickDefaultSetting(SettingKeys.LanguageParser, "en");
-        services.SetSidekickDefaultSetting(SettingKeys.LanguageUi, "en");
+        services.SetSidekickDefaultSetting(SettingKeys.LanguageUi, "ru");
         services.SetSidekickDefaultSetting(SettingKeys.Zoom, "1");
         services.SetSidekickDefaultSetting(SettingKeys.RetainClipboard, true);
 

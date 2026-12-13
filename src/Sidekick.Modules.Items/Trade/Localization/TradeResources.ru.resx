@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Base_Percentile" xml:space="preserve">      <value>Базовый процентиль</value>
+  </data>
+  <data name="CountString" xml:space="preserve">      <value>Показано {0} из {1} предметов</value>
+  </data>
+  <data name="Filters_Max" xml:space="preserve">      <value>Макс.</value>
+  </data>
+  <data name="Filters_Min" xml:space="preserve">      <value>Мин.</value>
+  </data>
+  <data name="ForceCategoryHint" xml:space="preserve">      <value>Если установить этот флажок, в результатах будет только эта категория. Если снять — в результатах будут все категории модификаторов (явные, расколотые и т. д.).</value>
+  </data>
+  <data name="Layout_Cards_Maximized" xml:space="preserve">      <value>Подробные результаты</value>
+  </data>
+  <data name="Layout_Cards_Minimized" xml:space="preserve">      <value>Краткие сведения</value>
+  </data>
+  <data name="LoadMoreData" xml:space="preserve">      <value>Загрузить ещё</value>
+  </data>
+  <data name="OpenQueryInWebsite" xml:space="preserve">      <value>Это URL текущего запроса для официального сайта. Нажмите кнопку, чтобы открыть его в браузере.</value>
+  </data>
+  <data name="Requires" xml:space="preserve">      <value>Требуется</value>
+  </data>
+  <data name="Trade" xml:space="preserve">      <value>Торговля</value>
+  </data>
+  <data name="Unidentified" xml:space="preserve">      <value>Неопознанный</value>
+  </data>
+  <data name="Search" xml:space="preserve">      <value>Поиск</value>
+  </data>
+  <data name="ResetFilters" xml:space="preserve">      <value>Сбросить фильтры</value>
+  </data>
+  <data name="Any" xml:space="preserve">      <value>Любой</value>
+  </data>
+  <data name="Yes" xml:space="preserve">      <value>Да</value>
+  </data>
+  <data name="No" xml:space="preserve">      <value>Нет</value>
+  </data>
+  <data name="Normalize_Values" xml:space="preserve">      <value>Нормализовать значения предметов. Для точных значений оставьте 0%.</value>
+  </data>
+  <data name="Filter_Settings" xml:space="preserve">      <value>Настройки фильтра</value>
+  </data>
+  <data name="TradeInstructions" xml:space="preserve">      <value>Сначала выберите свойства и модификаторы для сравнения предмета с торговыми объявлениями. Затем нажмите кнопку 'Поиск', чтобы получить результаты.</value>
+  </data>
+  <data name="NoResults" xml:space="preserve">      <value>Ничего не найдено</value>
+  </data>
+  <data name="PriceCheck_FillDefault_Min" xml:space="preserve">      <value>Заполнять мин. значение по умолчанию</value>
+  </data>
+  <data name="PriceCheck_FillDefault_Max" xml:space="preserve">      <value>Заполнять макс. значение по умолчанию</value>
+  </data>
+  <data name="AutoSelect_Default" xml:space="preserve">      <value>По умолчанию</value>
+  </data>
+  <data name="AutoSelect_Custom" xml:space="preserve">      <value>Пользовательский</value>
+  </data>
+  <data name="AutoSelect_Description" xml:space="preserve">      <value>Изменить поведение по умолчанию для торгового фильтра '{0}'.</value>
+  </data>
+  <data name="AutoSelect_Always_Description" xml:space="preserve">      <value>Фильтр '{0}' всегда будет выбран по умолчанию.</value>
+  </data>
+  <data name="AutoSelect_Never_Description" xml:space="preserve">      <value>Фильтр '{0}' никогда не будет выбран по умолчанию.</value>
+  </data>
+  <data name="AutoSelect_Any_Description" xml:space="preserve">      <value>У фильтра '{0}' значение по умолчанию будет 'Любой'.</value>
+  </data>
+  <data name="AutoSelect_Rules_Description" xml:space="preserve">      <value>Применить правила к фильтру '{0}'. Будет применено первое правило, где совпали все условия. Остальные правила игнорируются.</value>
+  </data>
+  <data name="AutoSelect_When" xml:space="preserve">      <value>Когда</value>
+  </data>
+  <data name="AutoSelect_Then" xml:space="preserve">      <value>Тогда</value>
+  </data>
+  <data name="AutoSelect_And" xml:space="preserve">      <value>И</value>
+  </data>
+  <data name="AutoSelect_AddRule" xml:space="preserve">      <value>Добавить правило</value>
+  </data>
+  <data name="AutoSelect_AddCondition" xml:space="preserve">      <value>Добавить условие</value>
+  </data>
+  <data name="AutoSelect_Rule" xml:space="preserve">      <value>Правило</value>
+  </data>
+  <data name="AutoSelect_RemoveRule" xml:space="preserve">      <value>Удалить правило</value>
+  </data>
+  <data name="AutoSelect_RemoveCondition" xml:space="preserve">      <value>Удалить условие</value>
+  </data>
+  <data name="AutoSelect_Result_Checked" xml:space="preserve">      <value>Фильтр отмечен</value>
+  </data>
+  <data name="AutoSelect_Result_Unchecked" xml:space="preserve">      <value>Фильтр не отмечен</value>
+  </data>
+  <data name="AutoSelect_Result_Any" xml:space="preserve">      <value>Фильтр: любой</value>
+  </data>
+  <data name="AutoSelect_Mode" xml:space="preserve">      <value>Режим</value>
+  </data>
+  <data name="AutoSelect_NormalizeBy" xml:space="preserve">      <value>Нормализовать по</value>
+  </data>
+  <data name="AutoSelect_FillMin" xml:space="preserve">      <value>Заполнить мин.</value>
+  </data>
+  <data name="AutoSelect_FillMax" xml:space="preserve">      <value>Заполнить макс.</value>
+  </data>
+  <data name="AutoSelect_OverrideDefaults" xml:space="preserve">      <value>Переопределить глобальные настройки?</value>
+  </data>
+  <data name="Stat_Fuzzy" xml:space="preserve">      <value>Sidekick не смог точно распознать эту характеристику, поэтому результат приблизительный. Проверьте его на официальном сайте торговли, если что-то выглядит неверно.</value>
+  </data>
+  <data name="Stat_NoTradeSupport" xml:space="preserve">      <value>Эта характеристика не поддерживается системой торговли, поэтому Sidekick не может создать по ней поиск. Чтобы выставить предмет или узнать цену, проверьте сайт торговли вручную.</value>
+  </data>
+  <data name="AutoSelect_SelectCategories" xml:space="preserve">      <value>Выбрать категории</value>
+  </data>
+</root>
