@@ -159,4 +159,7 @@
   <data name="Chromatic_CalculatingBasedOn" xml:space="preserve">
     <value>Calculating based on {0} Strength, {1} Dexterity, {2} Intelligence requirements</value>
   </data>
+  <data name="Chromatic_AverageCost" xml:space="preserve">
+      <value>Average Cost</value>
+  </data>
 </root>

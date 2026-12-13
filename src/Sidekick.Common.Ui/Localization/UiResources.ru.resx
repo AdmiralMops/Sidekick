@@ -241,4 +241,6 @@
   </data>
   <data name="Last_Updated" xml:space="preserve">      <value>Обновлено</value>
   </data>
+  <data name="Donate" xml:space="preserve"> <value>Поддержать</value>
+  </data>
 </root>

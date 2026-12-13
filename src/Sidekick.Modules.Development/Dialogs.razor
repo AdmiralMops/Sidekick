@@ -3,9 +3,9 @@
 @using Sidekick.Common.Ui.Buttons
 @using Sidekick.Common.Ui.Forms
 
-<FormFieldset Legend="Dialogs">
-    <ButtonSecondary OnClick="OpenConfirm">Confirmation</ButtonSecondary>
-    <ButtonSecondary OnClick="OpenOk">Ok</ButtonSecondary>
+<FormFieldset Legend="Диалоги">
+    <ButtonSecondary OnClick="OpenConfirm">Подтверждение</ButtonSecondary>
+    <ButtonSecondary OnClick="OpenOk">ОК</ButtonSecondary>
 </FormFieldset>
 
 @inject DialogProvider DialogProvider
@@ -14,12 +14,12 @@
 @code {
     private async Task OpenConfirm()
     {
-        var result = await DialogProvider.OpenConfirmationModal("Please confirm");
+        var result = await DialogProvider.OpenConfirmationModal("Подтвердите действие");
         Logger.LogInformation("Confirmation result: {result}", result);
     }
 
     private async Task OpenOk()
     {
-        await DialogProvider.OpenOkModal("Congratulations");
+        await DialogProvider.OpenOkModal("Поздравляем");
     }
 }

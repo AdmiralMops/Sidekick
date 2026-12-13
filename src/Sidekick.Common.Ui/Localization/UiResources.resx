@@ -303,4 +303,7 @@
   <data name="Last_Updated" xml:space="preserve">
       <value>Last Updated</value>
   </data>
+  <data name="Donate" xml:space="preserve">
+      <value>Donate</value>
+  </data>
 </root>

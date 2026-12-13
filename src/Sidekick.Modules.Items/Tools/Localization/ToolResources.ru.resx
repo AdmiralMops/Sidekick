@@ -145,4 +145,6 @@
   </data>
   <data name="Chromatic_CalculatingBasedOn" xml:space="preserve">      <value>Расчёт на основе требований: {0} сила, {1} ловкость, {2} интеллект</value>
   </data>
+  <data name="Chromatic_AverageCost" xml:space="preserve"> <value>Средняя стоимость</value>
+  </data>
 </root>

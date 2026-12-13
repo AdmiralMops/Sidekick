@@ -1,14 +1,14 @@
 @using Sidekick.Common.Debugging
 @using Sidekick.Common.Ui.Forms
 
-<FormFieldset Legend="Debug mode">
+<FormFieldset Legend="Режим отладки">
     <FormCheckbox Value="DebugService.IsDebug"
                   ValueChanged="value => DebugService.IsDebug = value">
-        Show the setup form and sample release notes in the splash window previews
+        Показывать форму настройки и пример описания обновления в предпросмотре заставки
     </FormCheckbox>
     <FormCheckbox Value="DebugService.HotkeysInAnyWindow"
                   ValueChanged="value => DebugService.HotkeysInAnyWindow = value">
-        Hotkeys work in any window, including chat commands like F5
+        Горячие клавиши работают в любом окне, включая чат-команды вроде F5
     </FormCheckbox>
 </FormFieldset>
 

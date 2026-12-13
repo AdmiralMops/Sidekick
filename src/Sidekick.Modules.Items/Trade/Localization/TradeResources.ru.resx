@@ -215,4 +215,8 @@
   </data>
   <data name="AutoSelect_SelectCategories" xml:space="preserve">      <value>Выбрать категории</value>
   </data>
+  <data name="Filter_InitialState" xml:space="preserve"> <value>Начальное состояние</value>
+  </data>
+  <data name="Filter_GlobalSettings" xml:space="preserve"> <value>Общие настройки</value>
+  </data>
 </root>

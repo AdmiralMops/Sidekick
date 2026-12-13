@@ -265,4 +265,10 @@ Click the button to open in your browser.</value>
   <data name="AutoSelect_SelectCategories" xml:space="preserve">
       <value>Select Categories</value>
   </data>
+  <data name="Filter_InitialState" xml:space="preserve">
+      <value>Initial State</value>
+  </data>
+  <data name="Filter_GlobalSettings" xml:space="preserve">
+      <value>Global Settings</value>
+  </data>
 </root>
